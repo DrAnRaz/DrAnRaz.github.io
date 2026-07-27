@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Anikó Rasztovácz — Evidence-Based People Development</title>
+<meta name="description" content="Dr. Anikó Rasztovácz, PhD in I-O Psychology. Evidence-based leadership coaching systems, printable guides, and practical workbooks.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231a2e4f'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23a07a3c' text-anchor='middle'%3EA·R%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1a2e4f;
+    --ivory: #f4f0e6;
+    --sage: #7a9e7e;
+    --gold: #a07a3c;
+    --ink: #22304a;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--ivory);
+    color: var(--ink);
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  h1, h2, h3 { font-family: 'Source Serif 4', Georgia, serif; color: var(--navy); }
+  a { color: var(--gold); }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+
+  header.site {
+    background: var(--navy);
+    color: var(--ivory);
+    padding: 18px 0;
+  }
+  header.site .wrap { display: flex; align-items: center; gap: 14px; }
+  .monogram {
+    font-family: 'Source Serif 4', Georgia, serif;
+    background: transparent;
+    border: 1.5px solid var(--gold);
+    color: var(--gold);
+    border-radius: 8px;
+    width: 42px; height: 42px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 17px; font-weight: 600;
+    flex-shrink: 0;
+  }
+  .sitename { font-weight: 600; letter-spacing: 0.2px; color: var(--ivory); font-size: 17px; }
+  .sitename small { display: block; font-weight: 400; color: #c8cfdd; font-size: 12.5px; letter-spacing: 0.4px; }
+
+  .hero { background: var(--navy); color: var(--ivory); padding: 64px 0 76px; }
+  .hero h1 { color: var(--ivory); font-size: clamp(30px, 5vw, 44px); line-height: 1.18; max-width: 640px; }
+  .hero h1 em { color: var(--gold); font-style: normal; }
+  .hero p.lede { margin-top: 20px; max-width: 560px; color: #d4dae6; font-size: 18px; }
+  .cred { display: inline-block; margin-top: 26px; padding: 7px 14px; border: 1px solid var(--sage); border-radius: 999px; color: var(--ivory); font-size: 13.5px; letter-spacing: 0.3px; }
+
+  section { padding: 60px 0; }
+  section h2 { font-size: 27px; margin-bottom: 8px; }
+  .rule { width: 52px; height: 3px; background: var(--gold); border: 0; margin: 14px 0 30px; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+  .card {
+    background: #fff;
+    border: 1px solid #e3ddcd;
+    border-radius: 12px;
+    padding: 26px;
+    display: flex; flex-direction: column;
+  }
+  .card h3 { font-size: 19px; margin-bottom: 10px; }
+  .card p { font-size: 15px; color: #4a5568; flex-grow: 1; }
+  .tag { display: inline-block; align-self: flex-start; font-size: 11.5px; font-weight: 600; letter-spacing: 0.8px; text-transform: uppercase; padding: 4px 10px; border-radius: 999px; margin-bottom: 14px; }
+  .tag.live { background: #e7efe8; color: #3f6743; }
+  .tag.soon { background: #f0e8d9; color: #8a6a34; }
+  .tag.free { background: #e8ecf4; color: var(--navy); }
+  .btn {
+    display: inline-block;
+    margin-top: 18px;
+    align-self: flex-start;
+    background: var(--navy);
+    color: var(--ivory);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14.5px;
+    padding: 11px 22px;
+    border-radius: 8px;
+  }
+  .btn:hover { background: #24406e; }
+  .price { font-weight: 600; color: var(--navy); margin-top: 12px; font-size: 15px; }
+
+  .about { background: #fff; }
+  .about p { max-width: 680px; margin-bottom: 16px; }
+
+  .contact { text-align: left; }
+  .contact .email {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 22px;
+    color: var(--navy);
+    text-decoration: none;
+    border-bottom: 2px solid var(--gold);
+  }
+  .contact p.note { margin-top: 14px; font-size: 14.5px; color: #64708a; }
+
+  footer { background: var(--navy); color: #aab4c8; padding: 26px 0; font-size: 13.5px; }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="monogram">A·R</div>
+    <div class="sitename">Dr. Anikó Rasztovácz<small>Evidence-based people development</small></div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1>Psychological research, translated into <em>tools that work</em>.</h1>
+    <p class="lede">Leadership coaching systems, printable guides, and practical workbooks — built on organizational psychology, ready to use the day you download them.</p>
+    <span class="cred">PhD in Industrial-Organizational Psychology · 20+ years in Human Resources</span>
+  </div>
+</div>
+
+<section id="products">
+  <div class="wrap">
+    <h2>Products</h2>
+    <hr class="rule">
+    <div class="cards">
+      <div class="card">
+        <span class="tag live">Available now</span>
+        <h3>The AnRaz Leadership Growth System</h3>
+        <p>A complete 6-session leadership coaching toolkit: facilitation sheets, client workbooks, pre/post assessments, and an ROI calculator. Fully editable — for coaches, mentors, and HR professionals.</p>
+        <div class="price">$447 · instant download</div>
+        <a class="btn" href="https://payhip.com/b/NzFZv">Get it on Payhip</a>
+      </div>
+      <div class="card">
+        <span class="tag soon">Coming soon</span>
+        <h3>Real-Life Scenario Comics</h3>
+        <p>Illustrated stories from everyday life, each resolved through the lens of a different evidence-based helping approach. Learn how proven methods work — one scenario at a time.</p>
+      </div>
+      <div class="card">
+        <span class="tag soon">Coming soon</span>
+        <h3>The Helping Approaches Guide</h3>
+        <p>A printable, booklet-style reference covering the major therapy and coaching models — what each one is, how it works, and when it helps.</p>
+      </div>
+      <div class="card">
+        <span class="tag free">Free</span>
+        <h3>English Course Library</h3>
+        <p>70 interactive English lessons across 7 levels (pre-A1 to C2), designed for kids and teens — Zoom-ready and neurodivergent-friendly.</p>
+        <a class="btn" href="https://dranraz.github.io/english-course-library/">Open the library</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <hr class="rule">
+    <p>I'm Dr. Anikó Rasztovácz — PhD in Industrial-Organizational Psychology with more than twenty years in human resources. I've spent my career watching good research stay locked inside journals while the people who needed it improvised.</p>
+    <p>So I build the bridge: evidence-based, ready-to-use development tools that translate psychological science into everyday results. No fluff, no subscriptions — every product is instantly downloadable and fully editable.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <hr class="rule">
+    <a class="email" href="mailto:Dr.AnRaz@yandex.com">Dr.AnRaz@yandex.com</a>
+    <p class="note">For licensing inquiries, product questions, and collaboration.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© 2026 Dr. Anikó Rasztovácz · All products are educational tools, not therapy or clinical services.</div>
+</footer>
+
+</body>
+</html>
