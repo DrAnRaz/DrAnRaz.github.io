@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legal Research Tool — Dr. Anikó Rasztovácz (Dr.AnRaz)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .gate { margin-top:36px; padding:24px; border:2px solid #b00; border-radius:6px; background:#fff5f5; }
+  .gate label { display:flex; gap:12px; align-items:flex-start; cursor:pointer; font-size:16px; line-height:1.5; }
+  .gate input[type=checkbox] { margin-top:4px; width:20px; height:20px; flex-shrink:0; cursor:pointer; }
+  .gate .btn[aria-disabled="true"] { opacity:.4; pointer-events:none; }
+  .limits li { margin-bottom:10px; line-height:1.6; }
+  .pending { margin-top:16px; padding:14px; background:#f4f4f4; border-left:3px solid #999; font-size:15px; }
+</style>
+</head>
+<body>
+
+<header>
+  <nav class="nav">
+    <a class="logo" href="index.html">Dr.AnRaz</a>
+    <div class="nav-links">
+      <a href="about.html">About</a>
+      <a href="toolkit.html">The Toolkit</a>
+      <a href="dbt.html">DBT &amp; Growth</a>
+      <a href="coaching.html">Coaching</a>
+      <a href="law.html">Legal Research</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section class="block">
+  <div class="wrap" style="max-width:820px;">
+    <div class="kicker">Research tool</div>
+    <h1 style="font-size:38px;">Legal Research Tool</h1>
+    <p style="margin-top:20px;font-size:19px;line-height:1.6;">An experimental research instrument that runs a structured legal analysis across multiple AI models, grounded in official government sources — and refuses to state anything it cannot trace back to one.</p>
+
+    <p style="margin-top:16px;"><strong>It is not legal advice, and I am not a lawyer.</strong> It is a way to orient yourself in an unfamiliar area of law before you speak to someone qualified.</p>
+
+    <h2 style="margin-top:44px;font-size:24px;">How it works</h2>
+    <p style="margin-top:14px;">You choose a jurisdiction, an area of law, and describe your question. The system then:</p>
+    <ul class="limits" style="margin-top:14px;padding-left:22px;">
+      <li><strong>Retrieves the actual source text</strong> from official legislative databases — not just a list of source names, but the provisions themselves.</li>
+      <li><strong>Checks whether each provision is still in force</strong>, flagging anything repealed, amended, or not yet effective.</li>
+      <li><strong>Runs an adversarial analysis.</strong> In <em>Debate</em> mode, three roles argue the matter — claimant's counsel, respondent's counsel, and an independent analyst. In <em>Consult</em> mode, an advisor, a devil's advocate, and a judicial perspective.</li>
+      <li><strong>Audits every citation</strong> against the retrieved text, and blocks any claim it cannot verify.</li>
+      <li><strong>Labels its own confidence</strong> on each point — settled, contested, uncertain, or unknown.</li>
+    </ul>
+
+    <h2 style="margin-top:44px;font-size:24px;">Coverage</h2>
+    <p style="margin-top:14px;"><strong>22 jurisdictions</strong> across four regions — US federal and California; the European Union and 17 member states; Serbia; and Australia. Areas include employment, civil, business, family, property, criminal, immigration, consumer, data protection, and technology law.</p>
+    <p style="margin-top:14px;">Analysis is produced in your own language where the jurisdiction supports it.</p>
+
+    <h2 style="margin-top:44px;font-size:24px;">What it cannot do</h2>
+    <p style="margin-top:14px;">I would rather you know the limits before you use it than after:</p>
+    <ul class="limits" style="margin-top:14px;padding-left:22px;">
+      <li>It <strong>cannot give you legal advice</strong> or tell you what to do in your situation.</li>
+      <li>It <strong>cannot calculate a deadline.</strong> Never use it to work out a filing window or limitation period — get those from an attorney.</li>
+      <li>It <strong>can still be wrong.</strong> The safeguards reduce fabricated citations; they do not eliminate error.</li>
+      <li>It is <strong>not comprehensive</strong> in any jurisdiction, and it may miss the authority that actually controls your matter.</li>
+      <li>Your question is sent to third-party AI providers, so it is <strong>not confidential or privileged.</strong></li>
+    </ul>
+
+    <div class="gate">
+      <p style="margin-bottom:18px;"><strong>Before you continue</strong> — please read the <a href="legal-disclaimer.html">full legal disclaimer</a> and confirm you understand what this tool is.</p>
+      <label>
+        <input type="checkbox" id="ack">
+        <span>I understand this is an educational research tool, not legal advice; that Dr. Anikó Rasztovácz is not an attorney and no attorney–client relationship is created; and that I must verify everything with a licensed lawyer before acting on it.</span>
+      </label>
+      <p style="margin-top:22px;">
+        <a class="btn" id="launch" href="#" aria-disabled="true">Open the Legal Research Tool</a>
+      </p>
+      <div class="pending" id="pending">The tool is not published yet — it is being prepared for release. Check back shortly.</div>
+    </div>
+
+    <p style="margin-top:32px;font-size:15px;color:#555;">Questions or feedback: <a href="mailto:Dr.AnRaz@yandex.com">Dr.AnRaz@yandex.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>Dr. Anikó Rasztovácz (Dr.AnRaz)</h4>
+      <p>Organizational psychologist (Ph.D.) and leadership coach. Research-grounded tools for growth — for everyone.</p>
+      <p class="legal">The Legal Research Tool provides general legal information for education and research only. It is not legal advice, it does not create an attorney–client relationship, and it is not a substitute for a licensed attorney in your jurisdiction.</p>
+      <p class="legal">© 2026 Dr. Anikó Rasztovácz. All rights reserved.</p>
+    </div>
+    <div>
+      <h4>Links</h4>
+      <p><a href="about.html">About</a> · <a href="toolkit.html">The Toolkit</a> · <a href="dbt.html">DBT &amp; Growth</a> · <a href="coaching.html">Coaching</a> · <a href="contact.html">Contact</a></p>
+      <p style="margin-top:12px;"><a href="https://www.linkedin.com/in/anikorasztovacz">LinkedIn</a></p>
+      <p style="margin-top:12px;"><a href="privacy.html">Privacy policy</a> · <a href="legal-disclaimer.html">Legal disclaimer</a></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ── Set this to the deployed tool URL to activate the page. ──
+  var TOOL_URL = "";   // e.g. "https://law.anikorasztovacz.com"
+
+  var ack = document.getElementById("ack");
+  var launch = document.getElementById("launch");
+  var pending = document.getElementById("pending");
+
+  if (TOOL_URL) { pending.style.display = "none"; }
+
+  function sync() {
+    var ready = ack.checked && TOOL_URL !== "";
+    launch.setAttribute("aria-disabled", ready ? "false" : "true");
+    launch.setAttribute("href", ready ? TOOL_URL : "#");
+    if (ready) {
+      launch.setAttribute("target", "_blank");
+      launch.setAttribute("rel", "noopener");
+    }
+  }
+
+  ack.addEventListener("change", function () {
+    try {
+      if (ack.checked) {
+        localStorage.setItem("lawai_disclaimer_ack", new Date().toISOString());
+      } else {
+        localStorage.removeItem("lawai_disclaimer_ack");
+      }
+    } catch (e) { /* private mode — acknowledgment simply is not remembered */ }
+    sync();
+  });
+
+  try {
+    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; }
+  } catch (e) { /* ignore */ }
+
+  sync();
+</script>
+
+</body>
+</html>
