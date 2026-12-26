@@ -3,17 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Dr. Anikó Rasztovácz (Dr.AnRaz) — Research-Grounded Tools for Growth</title>
 <meta name="description" content="Dr. Anikó Rasztovácz, PhD in Industrial-Organizational Psychology: leadership coaching, three books on Amazon, and DBT-inspired growth content — serious science, spoken in a human voice.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="stylesheet" href="styles.css">
+<link rel="canonical" href="https://dr.anikorasztovacz.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dr.anikorasztovacz.com/">
+<meta property="og:title" content="Dr. Anikó Rasztovácz (Dr.AnRaz) — Research-Grounded Tools for Growth">
+<meta property="og:description" content="Dr. Anikó Rasztovácz, PhD in Industrial-Organizational Psychology: leadership coaching, books on Amazon, and DBT-inspired growth content.">
+<meta property="og:image" content="https://dr.anikorasztovacz.com/img/toolkit-cover.png">
+<meta property="og:site_name" content="Dr.AnRaz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dr. Anikó Rasztovácz (Dr.AnRaz) — Research-Grounded Tools for Growth">
+<meta name="twitter:description" content="Dr. Anikó Rasztovácz, PhD in Industrial-Organizational Psychology: leadership coaching, books on Amazon, and DBT-inspired growth content.">
+<meta name="twitter:image" content="https://dr.anikorasztovacz.com/img/toolkit-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Dr.AnRaz",
+      "url": "https://dr.anikorasztovacz.com",
+      "description": "Research-grounded tools for growth by Dr. Anikó Rasztovácz"
+    },
+    {
+      "@type": "Person",
+      "name": "Dr. Anikó Rasztovácz",
+      "alternateName": "Dr.AnRaz",
+      "url": "https://dr.anikorasztovacz.com",
+      "jobTitle": "Organizational Psychologist",
+      "honorificPrefix": "Dr.",
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Walden University"
+      },
+      "hasCredential": {
+        "@type": "EducationalOccupationalCredential",
+        "credentialCategory": "Ph.D.",
+        "about": "Industrial-Organizational Psychology"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/anikorasztovacz"
+      ],
+      "knowsLanguage": ["en", "hu"]
+    }
+  ]
+}
+</script>
 </head>
 <body>
+<a href="#main" class="skip-to-content">Skip to content</a>
 
 <header>
-  <nav class="nav">
+  <nav class="nav" aria-label="Main navigation">
     <a class="logo" href="index.html">Dr.AnRaz</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="var n=this.nextElementSibling;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu')">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
     <div class="nav-links">
       <a href="about.html">About</a>
       <a href="coaching.html">Coaching &amp; Books</a>
@@ -24,7 +77,7 @@
   </nav>
 </header>
 
-<div class="wrap">
+<div class="wrap" id="main">
   <div class="hero">
     <div>
       <div class="kicker">Dr. Anikó Rasztovácz</div>
@@ -35,7 +88,7 @@
         <a class="link-quiet" href="about.html">About me →</a>
       </div>
     </div>
-    <img class="cover-img" src="img/toolkit-cover.png" alt="The AnRaz Leadership Growth System by Dr. Anikó Rasztovácz">
+    <img class="cover-img" src="img/toolkit-cover.png" alt="The AnRaz Leadership Growth System by Dr. Anikó Rasztovácz" width="1280" height="720">
   </div>
 </div>
 
@@ -72,7 +125,7 @@
       <p>My doctoral research examined how workplace ostracism erodes psychological safety — and how personality shapes the impact. Everything I build starts from that evidence: people grow when it's safe to be who they are.</p>
       <p style="margin-top:16px;"><a class="link-quiet" href="about.html">Read my story →</a></p>
     </div>
-    <div class="photo-ph">Professional photo<br>(placeholder)</div>
+    <div class="photo-ph" role="img" aria-label="Professional photo placeholder">Professional photo<br>(placeholder)</div>
   </div>
 </section>
 

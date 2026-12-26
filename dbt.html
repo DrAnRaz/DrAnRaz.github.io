@@ -3,17 +3,36 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>DBT &amp; Growth — Dr. Anikó Rasztovácz (Dr.AnRaz)</title>
 <meta name="description" content="DBT, made human: mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness — reimagined for everyday growth. Comic book and app coming soon.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="stylesheet" href="styles.css">
+<link rel="canonical" href="https://dr.anikorasztovacz.com/dbt.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dr.anikorasztovacz.com/dbt.html">
+<meta property="og:title" content="DBT & Growth — Dr. Anikó Rasztovácz (Dr.AnRaz)">
+<meta property="og:description" content="DBT, made human: mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness — reimagined for everyday growth.">
+<meta property="og:image" content="https://dr.anikorasztovacz.com/favicon.png">
+<meta property="og:site_name" content="Dr.AnRaz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DBT & Growth — Dr. Anikó Rasztovácz (Dr.AnRaz)">
+<meta name="twitter:description" content="DBT, made human: mindfulness, distress tolerance, emotion regulation, and interpersonal effectiveness — reimagined for everyday growth.">
+<meta name="twitter:image" content="https://dr.anikorasztovacz.com/favicon.png">
 </head>
 <body>
+<a href="#main" class="skip-to-content">Skip to content</a>
 
 <header>
-  <nav class="nav">
+  <nav class="nav" aria-label="Main navigation">
     <a class="logo" href="index.html">Dr.AnRaz</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="var n=this.nextElementSibling;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu')">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
     <div class="nav-links">
       <a href="about.html">About</a>
       <a href="coaching.html">Coaching &amp; Books</a>
@@ -24,14 +43,14 @@
   </nav>
 </header>
 
-<div class="wrap">
+<div class="wrap" id="main">
   <div class="hero">
     <div>
       <div class="kicker">Education &amp; Self-Discovery</div>
       <h1>DBT, made human.</h1>
       <p class="sub">Skills from Dialectical Behavior Therapy — reimagined for everyday growth. Serious science behind it, spoken in a human voice.</p>
     </div>
-    <div class="photo-ph">Comic artwork preview<br>(placeholder)</div>
+    <div class="photo-ph" role="img" aria-label="Comic artwork preview placeholder">Comic artwork preview<br>(placeholder)</div>
   </div>
 </div>
 

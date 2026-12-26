@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /legal-disclaimer.html
+
+Sitemap: https://dr.anikorasztovacz.com/sitemap.xml
