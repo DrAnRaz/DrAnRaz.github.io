@@ -55,6 +55,55 @@
     <p style="margin-top:14px;"><strong>22 jurisdictions</strong> across four regions — US federal and California; the European Union and 17 member states; Serbia; and Australia. Areas include employment, civil, business, family, property, criminal, immigration, consumer, data protection, and technology law.</p>
     <p style="margin-top:14px;">Analysis is produced in your own language where the jurisdiction supports it.</p>
 
+    <h2 style="margin-top:44px;font-size:24px;">Plans</h2>
+    <div style="margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;">
+      <div style="border:1px solid #ddd;border-radius:8px;padding:22px;">
+        <h3 style="font-size:18px;margin:0 0 8px;">Free</h3>
+        <p style="font-size:28px;font-weight:700;margin:0;">$0</p>
+        <p style="font-size:14px;color:#777;margin:4px 0 14px;">forever</p>
+        <ul style="font-size:15px;padding-left:18px;line-height:1.8;">
+          <li>5 queries per day</li>
+          <li>All 22 jurisdictions</li>
+          <li>Source verification</li>
+          <li>Adversarial analysis</li>
+        </ul>
+      </div>
+      <div style="border:2px solid #1a1a2e;border-radius:8px;padding:22px;background:#fafafa;">
+        <h3 style="font-size:18px;margin:0 0 8px;">Researcher</h3>
+        <p style="font-size:28px;font-weight:700;margin:0;">$39<span style="font-size:14px;font-weight:400;color:#777;">/mo</span></p>
+        <p style="font-size:14px;color:#777;margin:4px 0 14px;">or $390/year</p>
+        <ul style="font-size:15px;padding-left:18px;line-height:1.8;">
+          <li>50 queries per day</li>
+          <li>All 22 jurisdictions</li>
+          <li>Source verification</li>
+          <li>Citation treatment check</li>
+          <li>Priority processing</li>
+        </ul>
+      </div>
+      <div style="border:1px solid #ddd;border-radius:8px;padding:22px;">
+        <h3 style="font-size:18px;margin:0 0 8px;">Professional</h3>
+        <p style="font-size:28px;font-weight:700;margin:0;">$79<span style="font-size:14px;font-weight:400;color:#777;">/mo</span></p>
+        <p style="font-size:14px;color:#777;margin:4px 0 14px;">or $790/year</p>
+        <ul style="font-size:15px;padding-left:18px;line-height:1.8;">
+          <li>200 queries per day</li>
+          <li>All 22 jurisdictions</li>
+          <li>Full citation treatment</li>
+          <li>Deep research mode</li>
+          <li>API access</li>
+          <li>Priority support</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="student-discount" style="margin-top:24px;padding:18px;border:1px solid #2e7d32;border-radius:6px;background:#f1f8e9;">
+      <p style="margin:0 0 10px;font-size:16px;"><strong>Student discount</strong> — 50% off Researcher or Professional with a valid <code>.edu</code> email address.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <input type="email" id="edu-email" placeholder="you@university.edu" style="padding:8px 12px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
+        <button id="edu-verify" style="padding:8px 18px;border:none;border-radius:4px;background:#2e7d32;color:#fff;font-size:15px;cursor:pointer;">Verify .edu email</button>
+      </div>
+      <p id="edu-msg" style="margin:8px 0 0;font-size:14px;color:#555;display:none;"></p>
+    </div>
+
     <h2 style="margin-top:44px;font-size:24px;">What it cannot do</h2>
     <p style="margin-top:14px;">I would rather you know the limits before you use it than after:</p>
     <ul class="limits" style="margin-top:14px;padding-left:22px;">
@@ -143,6 +192,40 @@
   } catch (e) { /* ignore */ }
 
   sync();
+
+  // ── Student .edu discount verification ──
+  var eduEmail = document.getElementById("edu-email");
+  var eduVerify = document.getElementById("edu-verify");
+  var eduMsg = document.getElementById("edu-msg");
+
+  if (eduVerify) {
+    eduVerify.addEventListener("click", function () {
+      var email = (eduEmail.value || "").trim().toLowerCase();
+      eduMsg.style.display = "block";
+
+      if (!email || !email.includes("@")) {
+        eduMsg.style.color = "#c62828";
+        eduMsg.textContent = "Please enter a valid email address.";
+        return;
+      }
+
+      var domain = email.split("@")[1] || "";
+      var isEdu = domain.endsWith(".edu") || domain.endsWith(".edu.au") ||
+                  domain.endsWith(".ac.uk") || domain.endsWith(".ac.at") ||
+                  domain.endsWith(".ac.rs") || domain.endsWith(".uni-") ||
+                  domain.indexOf(".edu.") > -1 ||
+                  /\.(uni|university|college|escola|universite|universitat|egyetem|fakultet)\./i.test(domain);
+
+      if (isEdu) {
+        eduMsg.style.color = "#2e7d32";
+        eduMsg.textContent = "Academic email recognized. When you request access, mention your student discount — your Researcher plan will be $19.50/mo (50% off).";
+        try { localStorage.setItem("lawai_edu_email", email); } catch (e) {}
+      } else {
+        eduMsg.style.color = "#c62828";
+        eduMsg.textContent = "This does not appear to be an academic email (.edu, .ac.uk, .edu.au, etc.). If you believe this is an error, mention it in your access request.";
+      }
+    });
+  }
 </script>
 
 </body>
