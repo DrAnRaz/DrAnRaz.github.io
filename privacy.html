@@ -30,7 +30,7 @@
 <header>
   <nav class="nav" aria-label="Main navigation">
     <a class="logo" href="index.html">Dr.AnRaz</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="var n=this.nextElementSibling;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu')">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleNav(this)">
       <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
     <div class="nav-links">
@@ -47,11 +47,28 @@
   <div class="wrap" style="max-width:760px;">
     <div class="kicker">Legal</div>
     <h1 style="font-size:34px;">Privacy Policy</h1>
-    <p style="margin-top:20px;"><em>Last updated: July 26, 2026</em></p>
-    <p style="margin-top:20px;">This site is a static website. It does not use cookies, analytics trackers, or advertising, and it does not collect personal data on its own.</p>
-    <p style="margin-top:16px;"><strong>Email.</strong> If you write to Dr.AnRaz@yandex.com, your email address and message are used only to reply to you. They are never sold or shared.</p>
-    <p style="margin-top:16px;"><strong>External links.</strong> Links to third-party sites (e.g., LinkedIn) are governed by those sites' own policies.</p>
-    <p style="margin-top:16px;">Questions? Write to <a href="mailto:Dr.AnRaz@yandex.com">Dr.AnRaz@yandex.com</a>.</p>
+    <p style="margin-top:20px;"><em>Last updated: December 26, 2026</em></p>
+    <p style="margin-top:20px;">This site is a static website hosted on GitHub Pages. It does not use cookies, analytics trackers, or advertising, and it does not collect personal data on its own.</p>
+
+    <p style="margin-top:16px;"><strong>Email.</strong> If you write to Dr.AnRaz@yandex.com, your email address and message are stored only to reply to you. They are never sold, shared, or used for marketing. You may request deletion of your correspondence at any time by emailing the same address.</p>
+
+    <p style="margin-top:16px;"><strong>Local storage.</strong> The Legal Research page stores a single preference in your browser's localStorage (whether you have acknowledged the legal disclaimer). This data never leaves your device and is not transmitted to any server. You can clear it at any time through your browser settings.</p>
+
+    <p style="margin-top:16px;"><strong>External links.</strong> Links to third-party sites (e.g., LinkedIn, Amazon) are governed by those sites' own privacy policies.</p>
+
+    <h2 style="margin-top:32px;font-size:22px;">Your rights under California law (CCPA/CPRA)</h2>
+    <p style="margin-top:12px;">If you are a California resident, you have the right to: know what personal information is collected about you; request deletion of your personal information; and opt out of the sale or sharing of your personal information. This site does not sell or share personal information. To exercise any of these rights, email <a class="email-label" data-m="moc.xednay@zaRnA.rD" href="#">...</a>.</p>
+
+    <h2 style="margin-top:32px;font-size:22px;">For visitors from the European Union (GDPR)</h2>
+    <p style="margin-top:12px;">This site does not systematically collect personal data from EU visitors. If you contact me by email, I process your data on the basis of legitimate interest (responding to your inquiry). Your data is stored with Yandex Mail, which may process data outside the EU. You have the right to access, rectify, or erase your personal data, and to lodge a complaint with your local data protection authority. To exercise these rights, email <a class="email-label" data-m="moc.xednay@zaRnA.rD" href="#">...</a>.</p>
+
+    <h2 style="margin-top:32px;font-size:22px;">Hosting</h2>
+    <p style="margin-top:12px;">This site is hosted on <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/about-github-pages">GitHub Pages</a>. GitHub may collect technical log data (IP addresses, browser type) as described in <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. I do not have access to these logs.</p>
+
+    <h2 style="margin-top:32px;font-size:22px;">Changes to this policy</h2>
+    <p style="margin-top:12px;">I may update this policy from time to time. The "last updated" date above reflects the current version.</p>
+
+    <p style="margin-top:24px;">Questions? Write to <a class="email-label" data-m="moc.xednay@zaRnA.rD" href="#">...</a>.</p>
   </div>
 </section>
 
@@ -60,9 +77,9 @@
     <div>
       <h4>Dr. Anikó Rasztovácz (Dr.AnRaz)</h4>
       <p>Organizational psychologist (Ph.D.) with a leadership-coaching background. Research-grounded tools for growth — for everyone.</p>
-      <p class="legal">The DBT-inspired content on this site is educational and self-help in nature. It is not therapy, diagnosis, or treatment, and it does not replace care from a licensed mental-health professional. If you are in crisis, please contact local emergency services or a qualified provider.</p>
+      <p class="legal">The DBT-inspired content on this site is educational and self-help in nature. It is not therapy, diagnosis, or treatment, and it does not replace care from a licensed mental-health professional. If you are in crisis, please contact the <strong>988 Suicide If you are in crisis, please contact local emergency services or a qualified provider.amp; Crisis Lifeline</strong> (call or text 988 in the US), the <strong>Crisis Text Line</strong> (text HOME to 741741), or <strong>116 123</strong> (EU). Outside these regions, contact your local emergency services.</p>
       <p class="legal">This website was built with the help of AI tools. Every page was reviewed and approved by Dr. Anikó Rasztovácz, and the views expressed are her own.</p>
-      <p class="legal">© 2026 Dr. Anikó Rasztovácz. All rights reserved.</p>
+      <p class="legal">© <span class="copy-year">2026</span> Dr. Anikó Rasztovácz. All rights reserved.</p>
     </div>
     <div>
       <h4>Links</h4>
@@ -73,5 +90,6 @@
   </div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>

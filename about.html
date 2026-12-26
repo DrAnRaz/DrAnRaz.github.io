@@ -30,7 +30,7 @@
 <header>
   <nav class="nav" aria-label="Main navigation">
     <a class="logo" href="index.html">Dr.AnRaz</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="var n=this.nextElementSibling;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu')">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleNav(this)">
       <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
     <div class="nav-links">
@@ -84,9 +84,9 @@
     <div>
       <h4>Dr. Anikó Rasztovácz (Dr.AnRaz)</h4>
       <p>Organizational psychologist (Ph.D.) with a leadership-coaching background. Research-grounded tools for growth — for everyone.</p>
-      <p class="legal">The DBT-inspired content on this site is educational and self-help in nature. It is not therapy, diagnosis, or treatment, and it does not replace care from a licensed mental-health professional. If you are in crisis, please contact local emergency services or a qualified provider.</p>
+      <p class="legal">The DBT-inspired content on this site is educational and self-help in nature. It is not therapy, diagnosis, or treatment, and it does not replace care from a licensed mental-health professional. If you are in crisis, please contact the <strong>988 Suicide If you are in crisis, please contact local emergency services or a qualified provider.amp; Crisis Lifeline</strong> (call or text 988 in the US), the <strong>Crisis Text Line</strong> (text HOME to 741741), or <strong>116 123</strong> (EU). Outside these regions, contact your local emergency services.</p>
       <p class="legal">This website was built with the help of AI tools. Every page was reviewed and approved by Dr. Anikó Rasztovácz, and the views expressed are her own.</p>
-      <p class="legal">© 2026 Dr. Anikó Rasztovácz. All rights reserved.</p>
+      <p class="legal">© <span class="copy-year">2026</span> Dr. Anikó Rasztovácz. All rights reserved.</p>
     </div>
     <div>
       <h4>Links</h4>
@@ -97,5 +97,6 @@
   </div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>

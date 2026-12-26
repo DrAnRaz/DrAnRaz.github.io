@@ -30,7 +30,7 @@
 <header>
   <nav class="nav" aria-label="Main navigation">
     <a class="logo" href="index.html">Dr.AnRaz</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="var n=this.nextElementSibling;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu')">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleNav(this)">
       <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
     <div class="nav-links">
@@ -85,7 +85,7 @@
     <p style="margin-top:12px;">This disclaimer is governed by the laws of the State of California, United States, without regard to conflict-of-law rules. If any provision is held unenforceable, the remainder stays in effect. These terms may be updated at any time; the “last updated” date above reflects the current version, and continued use constitutes acceptance.</p>
 
     <h2 style="margin-top:32px;font-size:22px;">11. Contact</h2>
-    <p style="margin-top:12px;">Questions about this disclaimer: <a href="mailto:Dr.AnRaz@yandex.com">Dr.AnRaz@yandex.com</a>.</p>
+    <p style="margin-top:12px;">Questions about this disclaimer: <a class="email-label" data-m="moc.xednay@zaRnA.rD" href="#">...</a>.</p>
 
     <p style="margin-top:36px;padding:18px;border-left:3px solid #b00;background:#fff5f5;"><strong>In one line:</strong> this is an educational research tool built by a psychologist, not a lawyer — verify everything with a licensed attorney before you act on it.</p>
 
@@ -99,7 +99,7 @@
       <p>Organizational psychologist (Ph.D.) with a leadership-coaching background. Research-grounded tools for growth — for everyone.</p>
       <p class="legal">The AnRaz Legal Intelligence provides general legal information for education and research only. It is not legal advice, it does not create an attorney–client relationship, and it is not a substitute for a licensed attorney in your jurisdiction.</p>
       <p class="legal">This website was built with the help of AI tools. Every page was reviewed and approved by Dr. Anikó Rasztovácz, and the views expressed are her own.</p>
-      <p class="legal">© 2026 Dr. Anikó Rasztovácz. All rights reserved.</p>
+      <p class="legal">© <span class="copy-year">2026</span> Dr. Anikó Rasztovácz. All rights reserved.</p>
     </div>
     <div>
       <h4>Links</h4>
@@ -110,5 +110,6 @@
   </div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>

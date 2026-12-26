@@ -16,7 +16,7 @@
 <header>
   <nav class="nav" aria-label="Main navigation">
     <a class="logo" href="index.html">Dr.AnRaz</a>
-    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="var n=this.nextElementSibling;var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu')">
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" onclick="toggleNav(this)">
       <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
     </button>
     <div class="nav-links">
@@ -47,7 +47,7 @@
     <div>
       <h4>Dr. Anikó Rasztovácz (Dr.AnRaz)</h4>
       <p>Organizational psychologist (Ph.D.) with a leadership-coaching background. Research-grounded tools for growth — for everyone.</p>
-      <p class="legal">© 2026 Dr. Anikó Rasztovácz. All rights reserved.</p>
+      <p class="legal">© <span class="copy-year">2026</span> Dr. Anikó Rasztovácz. All rights reserved.</p>
     </div>
     <div>
       <h4>Links</h4>
@@ -58,5 +58,6 @@
   </div>
 </footer>
 
+<script src="site.js"></script>
 </body>
 </html>
