@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>AnRaz Jogi Kutatás — Dr. Rasztovácz Anikó (Dr.AnRaz)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .gate { margin-top:36px; padding:24px; border:2px solid #b00; border-radius:6px; background:#fff5f5; }
+  .gate label { display:flex; gap:12px; align-items:flex-start; cursor:pointer; font-size:16px; line-height:1.5; }
+  .gate input[type=checkbox] { margin-top:4px; width:20px; height:20px; flex-shrink:0; cursor:pointer; }
+  .gate .btn[aria-disabled="true"] { opacity:.4; pointer-events:none; }
+  .limits li { margin-bottom:10px; line-height:1.6; }
+  .pending { margin-top:16px; padding:14px; background:#f4f4f4; border-left:3px solid #999; font-size:15px; }
+</style>
+<link rel="canonical" href="https://dr.anikorasztovacz.com/hu/law.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dr.anikorasztovacz.com/hu/law.html">
+<meta property="og:title" content="Jogi kutatás — Dr. Rasztovácz Anikó (Dr.AnRaz)">
+<meta property="og:description" content="Mesterséges intelligenciával működő jogi kutatási eszköz, amely elsődleges forrásokat keres ki, ellenőrzi a hivatkozásokat, és kontradiktórius elemzést futtat 22 joghatóságban.">
+<meta property="og:image" content="https://dr.anikorasztovacz.com/favicon.png">
+<meta property="og:site_name" content="Dr.AnRaz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jogi kutatás — Dr. Rasztovácz Anikó (Dr.AnRaz)">
+<meta name="twitter:description" content="Mesterséges intelligenciával működő jogi kutatási eszköz, amely elsődleges forrásokat keres ki, ellenőrzi a hivatkozásokat, és kontradiktórius elemzést futtat 22 joghatóságban.">
+<meta name="twitter:image" content="https://dr.anikorasztovacz.com/favicon.png">
+<link rel="alternate" hreflang="en" href="https://dr.anikorasztovacz.com/law.html">
+<link rel="alternate" hreflang="hu" href="https://dr.anikorasztovacz.com/hu/law.html">
+<link rel="alternate" hreflang="sr" href="https://dr.anikorasztovacz.com/sr/law.html">
+<link rel="alternate" hreflang="x-default" href="https://dr.anikorasztovacz.com/law.html">
+</head>
+<body>
+<a href="#main" class="skip-to-content">Ugrás a tartalomhoz</a>
+
+<header>
+  <nav class="nav" aria-label="Fő navigáció">
+    <a class="logo" href="index.html">Dr.AnRaz</a>
+    <div class="lang-switch" aria-label="Language">
+      <a href="/law.html">EN</a>
+      <span class="active">HU</span>
+      <a href="/sr/law.html">SR</a>
+    </div>
+    <button class="nav-toggle" aria-label="Menü megnyitása" aria-expanded="false" onclick="toggleNav(this)">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="about.html">Rólam</a>
+      <a href="coaching.html">Coaching és könyvek</a>
+      <a href="dbt.html">DBT és növekedés</a>
+      <a href="law.html" class="active">Jogi kutatás</a>
+      <a href="contact.html">Kapcsolat</a>
+    </div>
+  </nav>
+</header>
+
+<section class="block" id="main">
+  <div class="wrap" style="max-width:820px;">
+    <div class="kicker">AnRaz Legal Intelligence</div>
+    <h1 style="font-size:38px;">AnRaz Legal Intelligence</h1>
+    <p style="margin-top:20px;font-size:19px;line-height:1.6;">Egy kutatási eszköz, amely strukturált jogi elemzést futtat több AI-modellen keresztül, hivatalos kormányzati forrásokra támaszkodva — és visszatart mindent, amit nem tud konkrét forrásra visszavezetni. Szigorúbb ellenőrzések vizsgálják, mely dokumentumot kapta meg valóban, honnan származik az idézet, és hogy a következtetés nem mond-e ellent a visszakeresett szövegnek.</p>
+
+    <p style="margin-top:16px;"><strong>Ez nem jogi tanácsadás, és nem vagyok ügyvéd.</strong> Ez egy módja annak, hogy tájékozódj egy ismeretlen jogterületen, mielőtt hozzáértő szakemberrel beszélnél.</p>
+
+    <h2 style="margin-top:44px;font-size:24px;">Hogyan működik</h2>
+    <p style="margin-top:14px;">Válassz joghatóságot, jogterületet, és írd le a kérdésedet. A rendszer ezután:</p>
+    <ul class="limits" style="margin-top:14px;padding-left:22px;">
+      <li><strong>Visszakeresi a tényleges forrászszöveget</strong> hivatalos jogszabályi és bírósági adatbázisokból — nem csupán a forrásmegnevezések listáját, hanem magukat a rendelkezéseket és ítéleteket.</li>
+      <li><strong>Ellenőrzi a visszakeresett dokumentum azonosságát</strong> — melyik bíróság, melyik jogszabály, melyik verzió — és a keresési eredményeket addig nyomként kezeli, amíg a hiteles dokumentum nincs a kezében.</li>
+      <li><strong>Ellenőrzi, hogy az adott rendelkezés még hatályban van-e</strong>, jelezve minden hatályon kívül helyezett, módosított vagy még nem hatályos elemet.</li>
+      <li><strong>Kontradiktórius elemzést futtat.</strong> <em>Vita</em> módban három szerep érvel az ügyről — a felperes jogi képviselője, az alperes jogi képviselője és egy független elemző. <em>Konzultáció</em> módban egy tanácsadó, egy ördög ügyvédje és egy bírói nézőpont.</li>
+      <li><strong>Minden hivatkozást ellenőriz</strong> a visszakeresett szöveg alapján, nyilvántartja, honnan származik az egyes idézetek, és blokkol minden olyan állítást, amelyet nem tud igazolni.</li>
+      <li><strong>Visszatartja a saját bizonyítékának ellentmondó következtetést</strong> — ha a visszakeresett szöveggel igazolt ellentmondást talál, az megállítja a publikálást, még akkor is, ha a többi rész rendben van.</li>
+      <li><strong>Saját magabiztossági szintjét jelöli</strong> minden pontnál — egyértelmű, vitatott, bizonytalan, vagy ismeretlen.</li>
+    </ul>
+
+    <h2 style="margin-top:44px;font-size:24px;">Lefedettség</h2>
+    <p style="margin-top:14px;"><strong>22 joghatóság</strong> négy régióban — USA szövetségi és Kalifornia; az Európai Unió és 17 tagállam; Szerbia; és Ausztrália. A jogterületek közé tartozik a munkajog, polgári jog, üzleti jog, családjog, ingatlanjog, büntetőjog, bevándorlási jog, fogyasztóvédelem, adatvédelem és technológiai jog.</p>
+    <p style="margin-top:14px;">Az elemzés a te nyelveden készül, ha az adott joghatóság támogatja.</p>
+
+    <h2 style="margin-top:44px;font-size:24px;">Árazás</h2>
+    <p style="margin-top:14px;">Csak azért fizetsz, amit használsz. Nincs előfizetés, nincs havi kötelezettség. Minden lekérdezés a teljes folyamaton átmegy — ellenőrzött források, kontradiktórius elemzés és hivatkozás-ellenőrzés.</p>
+
+    <div style="margin-top:18px;border:2px solid #1a1a2e;border-radius:8px;padding:28px;background:#fafafa;max-width:480px;">
+      <p style="font-size:28px;font-weight:700;margin:0;">$0,99<span style="font-size:16px;font-weight:400;color:#777;"> / lekérdezés</span></p>
+      <ul style="font-size:15px;padding-left:18px;line-height:1.8;margin-top:14px;">
+        <li>Mind a 22 joghatóság</li>
+        <li>Forrásellenőrzés és hivatkozáskezelés</li>
+        <li>Kontradiktórius elemzés (3 AI-szerep)</li>
+        <li>Determinisztikus biztonsági kapuk</li>
+        <li>Nincs lekérdezési korlát — használd, amennyit szükséges</li>
+      </ul>
+      <p style="margin-top:14px;font-size:14px;color:#555;">Feltöltesz egyenleget a fiókodra, és minden lekérdezés ebből vonódik le. A felhasználatlan egyenleg nem jár le.</p>
+    </div>
+
+    <div id="student-discount" style="margin-top:24px;padding:18px;border:1px solid #2e7d32;border-radius:6px;background:#f1f8e9;">
+      <p style="margin:0 0 10px;font-size:16px;"><strong>Diákkedvezmény — 50% kedvezmény</strong> érvényes akadémiai e-mail címmel (<code>.edu</code>, <code>.ac.uk</code>, <code>.edu.au</code> stb.).</p>
+      <p style="margin:0 0 10px;font-size:15px;color:#555;"><strong>$0,50 / lekérdezés</strong> ellenőrzött diákok számára.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <input type="email" id="edu-email" placeholder="neved@egyetem.edu" style="padding:8px 12px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
+        <button id="edu-verify" style="padding:8px 18px;border:none;border-radius:4px;background:#2e7d32;color:#fff;font-size:15px;cursor:pointer;">Jogosultság ellenőrzése</button>
+      </div>
+      <p id="edu-msg" style="margin:8px 0 0;font-size:14px;color:#555;display:none;"></p>
+    </div>
+
+    <h2 style="margin-top:44px;font-size:24px;">Mire nem képes</h2>
+    <p style="margin-top:14px;">Inkább előre szeretném, ha ismernéd a korlátokat, mint utólag:</p>
+    <ul class="limits" style="margin-top:14px;padding-left:22px;">
+      <li><strong>Nem ad jogi tanácsot</strong>, és nem mondja meg, mit tegyél az adott helyzetedben.</li>
+      <li><strong>Nem számol határidőt.</strong> Soha ne használd benyújtási határidő vagy elévülési idő kiszámítására — azt ügyvédtől kérd.</li>
+      <li><strong>Tévedhet.</strong> A biztonsági intézkedések csökkentik a kitalált hivatkozásokat; nem szüntetik meg a hibát.</li>
+      <li><strong>Nem átfogó</strong> egyetlen joghatóságban sem, és elkerülheti azt a jogforrást, amely az ügyedben valóban irányadó.</li>
+      <li><strong>Nem értékelték független ügyvédek.</strong> A megbízhatósági ellenőrzések szoftvertesztek és kisebb, AI-támogatott felülvizsgálatok.</li>
+      <li>A kérdésedet harmadik feles AI-szolgáltatóknak küldi, ezért <strong>nem bizalmas és nem esik ügyvédi titoktartás alá.</strong></li>
+    </ul>
+
+    <div style="margin-top:36px;padding:28px;border:2px solid #1a1a2e;border-radius:8px;background:#f8f8ff;text-align:center;">
+      <p style="font-size:22px;font-weight:700;margin:0;">Hamarosan</p>
+      <p style="margin-top:10px;font-size:16px;color:#555;">Az AnRaz Legal Intelligence a végső tesztelési fázisban van. Iratkozz fel, hogy értesülj az indulásról.</p>
+      <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
+        <input type="email" id="notify-email" placeholder="email@cimed.hu" style="padding:10px 14px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
+        <a class="btn" id="launch" href="#" style="display:inline-block;">Értesítést kérek</a>
+      </div>
+      <p id="notify-msg" style="margin:10px 0 0;font-size:14px;color:#555;display:none;"></p>
+    </div>
+
+    <div class="gate" style="margin-top:24px;">
+      <p style="margin-bottom:18px;"><strong>Indulás előtt</strong> — kérlek, olvasd el a <a href="../legal-disclaimer.html">teljes jogi nyilatkozatot</a>, hogy megértsd, mi ez az eszköz és mi nem.</p>
+      <label>
+        <input type="checkbox" id="ack">
+        <span>Megértettem, hogy ez egy ismeretterjesztő kutatási eszköz, nem jogi tanácsadás; hogy Dr. Rasztovácz Anikó nem ügyvéd, és nem jön létre ügyvéd-ügyfél kapcsolat; valamint hogy mindent ellenőriznem kell engedéllyel rendelkező ügyvéddel, mielőtt bármilyen lépést tennék ez alapján.</span>
+      </label>
+    </div>
+
+    <p style="margin-top:32px;font-size:15px;color:#555;">Kérdések vagy visszajelzés: <a class="email-label" data-m="moc.xednay@zaRnA.rD" href="#">...</a></p>
+  </div>
+</section>
+
+<footer id="site-footer" data-variant="legal"></footer>
+
+<script>
+  var ack = document.getElementById("ack");
+  var launch = document.getElementById("launch");
+  var notifyEmail = document.getElementById("notify-email");
+  var notifyMsg = document.getElementById("notify-msg");
+
+  launch.addEventListener("click", function (e) {
+    e.preventDefault();
+    var email = (notifyEmail.value || "").trim().toLowerCase();
+    notifyMsg.style.display = "block";
+    if (!email || !email.includes("@")) {
+      notifyMsg.style.color = "#c62828";
+      notifyMsg.textContent = "Kérlek, adj meg egy érvényes e-mail címet.";
+      return;
+    }
+    var mailto = "mailto:Dr.AnRaz@yandex.com?subject=" +
+      encodeURIComponent("AnRaz Legal Intelligence — értesítés az induláskor") +
+      "&body=" + encodeURIComponent("Kérem, értesítsenek, amikor az AnRaz Legal Intelligence elindul.\n\nE-mail: " + email);
+    window.location.href = mailto;
+    notifyMsg.style.color = "#2e7d32";
+    notifyMsg.textContent = "Köszönjük! Küld el a most megnyílt e-mailt a feliratkozás befejezéséhez.";
+    try { localStorage.setItem("lawai_notify_email", email); } catch (e) {}
+  });
+
+  ack.addEventListener("change", function () {
+    try {
+      if (ack.checked) {
+        localStorage.setItem("lawai_disclaimer_ack", new Date().toISOString());
+      } else {
+        localStorage.removeItem("lawai_disclaimer_ack");
+      }
+    } catch (e) {}
+  });
+
+  try {
+    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; }
+  } catch (e) {}
+
+  // ── Diák .edu kedvezmény ellenőrzés ──
+  var eduEmail = document.getElementById("edu-email");
+  var eduVerify = document.getElementById("edu-verify");
+  var eduMsg = document.getElementById("edu-msg");
+
+  if (eduVerify) {
+    eduVerify.addEventListener("click", function () {
+      var email = (eduEmail.value || "").trim().toLowerCase();
+      eduMsg.style.display = "block";
+
+      if (!email || !email.includes("@")) {
+        eduMsg.style.color = "#c62828";
+        eduMsg.textContent = "Kérlek, adj meg egy érvényes e-mail címet.";
+        return;
+      }
+
+      var domain = email.split("@")[1] || "";
+      var isEdu = domain.endsWith(".edu") || domain.endsWith(".edu.au") ||
+                  domain.endsWith(".ac.uk") || domain.endsWith(".ac.at") ||
+                  domain.endsWith(".ac.rs") || domain.endsWith(".uni-") ||
+                  domain.indexOf(".edu.") > -1 ||
+                  /\.(uni|university|college|escola|universite|universitat|egyetem|fakultet)\./i.test(domain);
+
+      if (isEdu) {
+        eduMsg.style.color = "#2e7d32";
+        eduMsg.textContent = "Akadémiai e-mail felismerve. A hozzáférés kérésekor említsd meg a diákkedvezményt — lekérdezésenként $0,50-t fizetsz (50% kedvezmény).";
+        try { localStorage.setItem("lawai_edu_email", email); } catch (e) {}
+      } else {
+        eduMsg.style.color = "#c62828";
+        eduMsg.textContent = "Ez nem tűnik akadémiai e-mail címnek (.edu, .ac.uk, .edu.au stb.). Ha úgy gondolod, hogy ez tévedés, említsd meg a hozzáférési kérelemben.";
+      }
+    });
+  }
+</script>
+
+<script src="../site.js"></script>
+</body>
+</html>

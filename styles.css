@@ -39,7 +39,18 @@ header {
   display: flex; justify-content: space-between; align-items: center;
   padding: 18px 24px; max-width: 1060px; margin: 0 auto;
 }
-.logo { font-size: 19px; font-weight: 700; text-decoration: none; color: var(--navy); }
+.logo { font-size: 19px; font-weight: 700; text-decoration: none; color: var(--navy); flex-shrink: 0; }
+
+/* --- Language switcher --- */
+.lang-switch {
+  display: flex; gap: 6px; align-items: center; margin-left: auto; margin-right: 16px;
+  font-size: 13px; font-weight: 500;
+}
+.lang-switch a, .lang-switch span {
+  text-decoration: none; color: var(--navy); padding: 2px 6px; border-radius: 4px;
+}
+.lang-switch .active { background: var(--gold); color: #fff; }
+.lang-switch a:hover { color: var(--gold); }
 .nav-links { display: flex; gap: 26px; flex-wrap: wrap; }
 .nav-links a {
   text-decoration: none; color: var(--navy); font-size: 14.5px; font-weight: 500;

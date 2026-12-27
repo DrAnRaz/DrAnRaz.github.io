@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="sr-Latn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>AnRaz Legal Intelligence — Dr. Anikó Rasztovácz (Dr.AnRaz)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  .gate { margin-top:36px; padding:24px; border:2px solid #b00; border-radius:6px; background:#fff5f5; }
+  .gate label { display:flex; gap:12px; align-items:flex-start; cursor:pointer; font-size:16px; line-height:1.5; }
+  .gate input[type=checkbox] { margin-top:4px; width:20px; height:20px; flex-shrink:0; cursor:pointer; }
+  .gate .btn[aria-disabled="true"] { opacity:.4; pointer-events:none; }
+  .limits li { margin-bottom:10px; line-height:1.6; }
+  .pending { margin-top:16px; padding:14px; background:#f4f4f4; border-left:3px solid #999; font-size:15px; }
+</style>
+<link rel="canonical" href="https://dr.anikorasztovacz.com/sr/law.html">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dr.anikorasztovacz.com/sr/law.html">
+<meta property="og:title" content="Pravna istraživanja — Dr. Anikó Rasztovácz (Dr.AnRaz)">
+<meta property="og:description" content="AI alat za pravna istraživanja koji pronalazi primarne izvore, verifikuje citate i sprovodi kontradiktorne analize u 22 jurisdikcije.">
+<meta property="og:image" content="https://dr.anikorasztovacz.com/favicon.png">
+<meta property="og:site_name" content="Dr.AnRaz">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pravna istraživanja — Dr. Anikó Rasztovácz (Dr.AnRaz)">
+<meta name="twitter:description" content="AI alat za pravna istraživanja koji pronalazi primarne izvore, verifikuje citate i sprovodi kontradiktorne analize u 22 jurisdikcije.">
+<meta name="twitter:image" content="https://dr.anikorasztovacz.com/favicon.png">
+<link rel="alternate" hreflang="en" href="https://dr.anikorasztovacz.com/law.html">
+<link rel="alternate" hreflang="hu" href="https://dr.anikorasztovacz.com/hu/law.html">
+<link rel="alternate" hreflang="sr" href="https://dr.anikorasztovacz.com/sr/law.html">
+<link rel="alternate" hreflang="x-default" href="https://dr.anikorasztovacz.com/law.html">
+</head>
+<body>
+<a href="#main" class="skip-to-content">Preskoči na sadržaj</a>
+
+<header>
+  <nav class="nav" aria-label="Glavna navigacija">
+    <a class="logo" href="index.html">Dr.AnRaz</a>
+    <div class="lang-switch" aria-label="Language">
+      <a href="/law.html">EN</a>
+      <a href="/hu/law.html">HU</a>
+      <span class="active">SR</span>
+    </div>
+    <button class="nav-toggle" aria-label="Otvori meni" aria-expanded="false" onclick="toggleNav(this)">
+      <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+    <div class="nav-links">
+      <a href="about.html">O meni</a>
+      <a href="coaching.html">Koučing i knjige</a>
+      <a href="dbt.html">DBT i rast</a>
+      <a href="law.html" class="active">Pravna istraživanja</a>
+      <a href="contact.html">Kontakt</a>
+    </div>
+  </nav>
+</header>
+
+<section class="block" id="main">
+  <div class="wrap" style="max-width:820px;">
+    <div class="kicker">AnRaz Legal Intelligence</div>
+    <h1 style="font-size:38px;">AnRaz Legal Intelligence</h1>
+    <p style="margin-top:20px;font-size:19px;line-height:1.6;">Istraživački instrument koji sprovodi strukturiranu pravnu analizu preko više AI modela, zasnovan na zvaničnim državnim izvorima — i koji zadržava svaki nalaz koji ne može da poveže sa konkretnim izvorom. Strože provere utvrđuju koji je dokument zaista preuzet, odakle potiče svaki citat i da li zaključak protivreči preuzetom tekstu.</p>
+
+    <p style="margin-top:16px;"><strong>Ovo nije pravni savet i ja nisam advokat.</strong> Ovo je način da se orijentišete u nepoznatoj oblasti prava pre nego što razgovarate sa kvalifikovanim stručnjakom.</p>
+
+    <h2 style="margin-top:44px;font-size:24px;">Kako funkcioniše</h2>
+    <p style="margin-top:14px;">Vi birate jurisdikciju, oblast prava i opisujete svoje pitanje. Sistem zatim:</p>
+    <ul class="limits" style="margin-top:14px;padding-left:22px;">
+      <li><strong>Preuzima stvarni tekst izvora</strong> iz zvaničnih zakonodavnih i sudskih baza podataka — ne samo listu naziva izvora, već same odredbe i presude.</li>
+      <li><strong>Proverava identitet onoga što je preuzeto</strong> — koji sud, koji zakon, koju verziju — i tretira rezultate pretrage kao tragove dok autoritativni dokument nije u rukama.</li>
+      <li><strong>Proverava da li je svaka odredba još uvek na snazi</strong>, označavajući sve što je ukinuto, izmenjeno ili još nije stupilo na snagu.</li>
+      <li><strong>Sprovodi kontradiktornu analizu.</strong> U režimu <em>Debata</em>, tri uloge raspravljaju o pitanju — zastupnik tužioca, zastupnik tuženog i nezavisni analitičar. U režimu <em>Konsultacija</em>, savetnik, đavolji advokat i sudska perspektiva.</li>
+      <li><strong>Proverava svaki citat</strong> u odnosu na preuzeti tekst, vodi evidenciju o poreklu svakog citata i blokira svaki navod koji ne može da verifikuje.</li>
+      <li><strong>Zadržava zaključak koji protivreči sopstvenim dokazima</strong> — potvrđeni sukob sa preuzetim tekstom zaustavlja objavljivanje, čak i kada sve ostalo izgleda ispravno.</li>
+      <li><strong>Označava sopstveni nivo pouzdanosti</strong> za svaku tačku — ustaljeno, sporno, neizvesno ili nepoznato.</li>
+    </ul>
+
+    <h2 style="margin-top:44px;font-size:24px;">Pokrivenost</h2>
+    <p style="margin-top:14px;"><strong>22 jurisdikcije</strong> u četiri regiona — savezni nivo SAD-a i Kalifornija; Evropska unija i 17 država članica; Srbija; i Australija. Oblasti uključuju radno, građansko, privredno, porodično, imovinsko, krivično, imigraciono, potrošačko pravo, zaštitu podataka i pravo tehnologija.</p>
+    <p style="margin-top:14px;">Analiza se izrađuje na vašem jeziku gde jurisdikcija to podržava.</p>
+
+    <h2 style="margin-top:44px;font-size:24px;">Cene</h2>
+    <p style="margin-top:14px;">Plaćate samo ono što koristite. Bez pretplate, bez mesečne obaveze. Svaki upit prolazi kroz kompletnu obradu — verifikovani izvori, kontradiktorna analiza i provera citata.</p>
+
+    <div style="margin-top:18px;border:2px solid #1a1a2e;border-radius:8px;padding:28px;background:#fafafa;max-width:480px;">
+      <p style="font-size:28px;font-weight:700;margin:0;">$0,99<span style="font-size:16px;font-weight:400;color:#777;"> po upitu</span></p>
+      <ul style="font-size:15px;padding-left:18px;line-height:1.8;margin-top:14px;">
+        <li>Svih 22 jurisdikcija</li>
+        <li>Verifikacija izvora i provera citata</li>
+        <li>Kontradiktorna analiza (3 AI uloge)</li>
+        <li>Determinističke sigurnosne provere</li>
+        <li>Bez ograničenja upita — koristite koliko vam treba</li>
+      </ul>
+      <p style="margin-top:14px;font-size:14px;color:#555;">Dopunite kredit na svom nalogu i svaki upit se oduzima od salda. Neiskorišćeni kredit ne ističe.</p>
+    </div>
+
+    <div id="student-discount" style="margin-top:24px;padding:18px;border:1px solid #2e7d32;border-radius:6px;background:#f1f8e9;">
+      <p style="margin:0 0 10px;font-size:16px;"><strong>Studentska cena — 50% popusta</strong> sa važećom akademskom email adresom (<code>.edu</code>, <code>.ac.uk</code>, <code>.edu.au</code> itd.).</p>
+      <p style="margin:0 0 10px;font-size:15px;color:#555;"><strong>$0,50 po upitu</strong> za verifikovane studente.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
+        <input type="email" id="edu-email" placeholder="vi@univerzitet.edu" style="padding:8px 12px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
+        <button id="edu-verify" style="padding:8px 18px;border:none;border-radius:4px;background:#2e7d32;color:#fff;font-size:15px;cursor:pointer;">Proverite podobnost</button>
+      </div>
+      <p id="edu-msg" style="margin:8px 0 0;font-size:14px;color:#555;display:none;"></p>
+    </div>
+
+    <h2 style="margin-top:44px;font-size:24px;">Šta ne može da uradi</h2>
+    <p style="margin-top:14px;">Radije bih da znate ograničenja pre nego što ga koristite, a ne posle:</p>
+    <ul class="limits" style="margin-top:14px;padding-left:22px;">
+      <li><strong>Ne može da vam pruži pravni savet</strong> niti da vam kaže šta da uradite u vašoj situaciji.</li>
+      <li><strong>Ne može da izračuna rok.</strong> Nikada ga ne koristite za izračunavanje roka za podnošenje ili zastarelosti — to zatražite od advokata.</li>
+      <li><strong>Može i dalje da pogreši.</strong> Sigurnosne mere smanjuju izmišljene citate; ne eliminišu greške.</li>
+      <li><strong>Nije sveobuhvatan</strong> ni u jednoj jurisdikciji i može propustiti izvor koji zaista upravlja vašim pitanjem.</li>
+      <li><strong>Nije evaluiran od strane nezavisnih advokata.</strong> Njegove provere pouzdanosti su softverski testovi i manje recenzije uz pomoć AI modela.</li>
+      <li>Vaše pitanje se šalje provajderima AI usluga trećih strana, tako da <strong>nije poverljivo niti zaštićeno profesionalnom tajnom.</strong></li>
+    </ul>
+
+    <div style="margin-top:36px;padding:28px;border:2px solid #1a1a2e;border-radius:8px;background:#f8f8ff;text-align:center;">
+      <p style="font-size:22px;font-weight:700;margin:0;">Uskoro dostupno</p>
+      <p style="margin-top:10px;font-size:16px;color:#555;">AnRaz Legal Intelligence je u završnom testiranju. Prijavite se da budete obavešteni kada bude pokrenut.</p>
+      <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
+        <input type="email" id="notify-email" placeholder="vaš@email.com" style="padding:10px 14px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
+        <a class="btn" id="launch" href="#" style="display:inline-block;">Obavesti me</a>
+      </div>
+      <p id="notify-msg" style="margin:10px 0 0;font-size:14px;color:#555;display:none;"></p>
+    </div>
+
+    <div class="gate" style="margin-top:24px;">
+      <p style="margin-bottom:18px;"><strong>Pre pokretanja</strong> — pročitajte <a href="../legal-disclaimer.html">potpunu pravnu napomenu</a> kako biste razumeli šta ovaj alat jeste, a šta nije.</p>
+      <label>
+        <input type="checkbox" id="ack">
+        <span>Razumem da je ovo edukativni istraživački alat, a ne pravni savet; da Dr. Anikó Rasztovácz nije advokat i da se ne uspostavlja nikakav odnos advokat–klijent; i da moram sve da proverim sa licenciranim advokatom pre nego što postupim po nalazima.</span>
+      </label>
+    </div>
+
+    <p style="margin-top:32px;font-size:15px;color:#555;">Pitanja ili utisci: <a class="email-label" data-m="moc.xednay@zaRnA.rD" href="#">...</a></p>
+  </div>
+</section>
+
+<footer id="site-footer" data-variant="legal"></footer>
+
+<script>
+  var ack = document.getElementById("ack");
+  var launch = document.getElementById("launch");
+  var notifyEmail = document.getElementById("notify-email");
+  var notifyMsg = document.getElementById("notify-msg");
+
+  launch.addEventListener("click", function (e) {
+    e.preventDefault();
+    var email = (notifyEmail.value || "").trim().toLowerCase();
+    notifyMsg.style.display = "block";
+    if (!email || !email.includes("@")) {
+      notifyMsg.style.color = "#c62828";
+      notifyMsg.textContent = "Unesite ispravnu email adresu.";
+      return;
+    }
+    var mailto = "mailto:Dr.AnRaz@yandex.com?subject=" +
+      encodeURIComponent("AnRaz Legal Intelligence — obavesti me pri pokretanju") +
+      "&body=" + encodeURIComponent("Molim vas obavestite me kada AnRaz Legal Intelligence bude pokrenut.\n\nEmail: " + email);
+    window.location.href = mailto;
+    notifyMsg.style.color = "#2e7d32";
+    notifyMsg.textContent = "Hvala! Pošaljite email koji se upravo otvorio da biste završili prijavu.";
+    try { localStorage.setItem("lawai_notify_email", email); } catch (e) {}
+  });
+
+  ack.addEventListener("change", function () {
+    try {
+      if (ack.checked) {
+        localStorage.setItem("lawai_disclaimer_ack", new Date().toISOString());
+      } else {
+        localStorage.removeItem("lawai_disclaimer_ack");
+      }
+    } catch (e) {}
+  });
+
+  try {
+    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; }
+  } catch (e) {}
+
+  // ── Student .edu discount verification ──
+  var eduEmail = document.getElementById("edu-email");
+  var eduVerify = document.getElementById("edu-verify");
+  var eduMsg = document.getElementById("edu-msg");
+
+  if (eduVerify) {
+    eduVerify.addEventListener("click", function () {
+      var email = (eduEmail.value || "").trim().toLowerCase();
+      eduMsg.style.display = "block";
+
+      if (!email || !email.includes("@")) {
+        eduMsg.style.color = "#c62828";
+        eduMsg.textContent = "Unesite ispravnu email adresu.";
+        return;
+      }
+
+      var domain = email.split("@")[1] || "";
+      var isEdu = domain.endsWith(".edu") || domain.endsWith(".edu.au") ||
+                  domain.endsWith(".ac.uk") || domain.endsWith(".ac.at") ||
+                  domain.endsWith(".ac.rs") || domain.endsWith(".uni-") ||
+                  domain.indexOf(".edu.") > -1 ||
+                  /\.(uni|university|college|escola|universite|universitat|egyetem|fakultet)\./i.test(domain);
+
+      if (isEdu) {
+        eduMsg.style.color = "#2e7d32";
+        eduMsg.textContent = "Akademski email je prepoznat. Kada zatražite pristup, napomenite studentski popust — plaćate $0,50 po upitu (50% popusta).";
+        try { localStorage.setItem("lawai_edu_email", email); } catch (e) {}
+      } else {
+        eduMsg.style.color = "#c62828";
+        eduMsg.textContent = "Ovo ne izgleda kao akademski email (.edu, .ac.uk, .edu.au itd.). Ako mislite da je ovo greška, napomenite to u zahtevu za pristup.";
+      }
+    });
+  }
+</script>
+
+<script src="../site.js"></script>
+</body>
+</html>
