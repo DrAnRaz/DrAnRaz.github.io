@@ -5,7 +5,7 @@
   --navy: #1a2e4f;
   --ivory: #f4f0e6;
   --sage: #7a9e7e;
-  --gold: #a07a3c;
+  --gold: #8a6830;
   --sand: #e3dcc9;
   --ink: #22314d;
 }
@@ -65,7 +65,7 @@ header {
   font-weight: 600; font-size: 15px; border: none; cursor: pointer;
   font-family: 'Inter', sans-serif;
 }
-.btn:hover { background: #8a6832; }
+.btn:hover { background: #715527; }
 .btn-navy { background: var(--navy); }
 .btn-navy:hover { background: #12223c; }
 .link-quiet {
@@ -148,6 +148,13 @@ footer h4 { font-family: 'Lora', serif; color: var(--ivory); font-size: 16px; ma
 footer a { color: #d8c3a5; }
 footer .legal { font-size: 12.5px; color: #94a1b5; margin-top: 18px; line-height: 1.6; }
 
+/* --- Screen-reader only --- */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0;
+  margin: -1px; overflow: hidden; clip: rect(0,0,0,0);
+  white-space: nowrap; border: 0;
+}
+
 /* --- Skip to content --- */
 .skip-to-content {
   position: absolute; left: -9999px; top: auto;
@@ -184,4 +191,7 @@ footer .legal { font-size: 12.5px; color: #94a1b5; margin-top: 18px; line-height
     font-size: 15px; padding: 10px 0; min-height: 44px;
     display: flex; align-items: center;
   }
+
+  .skill-grid { grid-template-columns: 1fr; }
+  .card { min-width: 0; overflow-wrap: break-word; }
 }
