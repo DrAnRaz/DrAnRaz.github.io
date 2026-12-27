@@ -60,7 +60,7 @@
   </nav>
 </header>
 
-<section class="block" id="main">
+<main class="block" id="main">
   <div class="wrap" style="max-width:820px;">
     <div class="kicker">AnRaz Legal Intelligence</div>
     <h1 style="font-size:38px;">AnRaz Legal Intelligence</h1>
@@ -103,10 +103,11 @@
       <p style="margin:0 0 10px;font-size:16px;"><strong>Studentska cena — 50% popusta</strong> sa važećom akademskom email adresom (<code>.edu</code>, <code>.ac.uk</code>, <code>.edu.au</code> itd.).</p>
       <p style="margin:0 0 10px;font-size:15px;color:#555;"><strong>$0,50 po upitu</strong> za verifikovane studente.</p>
       <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;">
-        <input type="email" id="edu-email" placeholder="vi@univerzitet.edu" style="padding:8px 12px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
+        <label for="edu-email" class="sr-only">Akademska email adresa</label>
+        <input type="email" id="edu-email" placeholder="vi@univerzitet.edu" aria-label="Akademska email adresa" style="padding:8px 12px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
         <button id="edu-verify" style="padding:8px 18px;border:none;border-radius:4px;background:#2e7d32;color:#fff;font-size:15px;cursor:pointer;">Proverite podobnost</button>
       </div>
-      <p id="edu-msg" style="margin:8px 0 0;font-size:14px;color:#555;display:none;"></p>
+      <p id="edu-msg" role="status" aria-live="polite" style="margin:8px 0 0;font-size:14px;color:#555;display:none;"></p>
     </div>
 
     <h2 style="margin-top:44px;font-size:24px;">Šta ne može da uradi</h2>
@@ -124,10 +125,11 @@
       <p style="font-size:22px;font-weight:700;margin:0;">Uskoro dostupno</p>
       <p style="margin-top:10px;font-size:16px;color:#555;">AnRaz Legal Intelligence je u završnom testiranju. Prijavite se da budete obavešteni kada bude pokrenut.</p>
       <div style="margin-top:16px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;align-items:center;">
-        <input type="email" id="notify-email" placeholder="vaš@email.com" style="padding:10px 14px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
+        <label for="notify-email" class="sr-only">Vaša email adresa</label>
+        <input type="email" id="notify-email" placeholder="vaš@email.com" aria-label="Vaša email adresa" style="padding:10px 14px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
         <a class="btn" id="launch" href="#" style="display:inline-block;">Obavesti me</a>
       </div>
-      <p id="notify-msg" style="margin:10px 0 0;font-size:14px;color:#555;display:none;"></p>
+      <p id="notify-msg" role="status" aria-live="polite" style="margin:10px 0 0;font-size:14px;color:#555;display:none;"></p>
     </div>
 
     <div class="gate" style="margin-top:24px;">
@@ -140,7 +142,7 @@
 
     <p style="margin-top:32px;font-size:15px;color:#555;">Pitanja ili utisci: <a class="email-label" data-m="moc.xednay@zaRnA.rD" href="#">...</a></p>
   </div>
-</section>
+</main>
 
 <footer id="site-footer" data-variant="legal"></footer>
 
