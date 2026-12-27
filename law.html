@@ -23,12 +23,12 @@
 <link rel="canonical" href="https://dr.anikorasztovacz.com/law.html">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dr.anikorasztovacz.com/law.html">
-<meta property="og:title" content="Legal Research — Dr. Anikó Rasztovácz (Dr.AnRaz)">
+<meta property="og:title" content="Legal Intelligence — Dr. Anikó Rasztovácz (Dr.AnRaz)">
 <meta property="og:description" content="An AI-powered legal research tool that retrieves primary sources, verifies citations, and runs adversarial analysis across 22 jurisdictions.">
 <meta property="og:image" content="https://dr.anikorasztovacz.com/favicon.png">
 <meta property="og:site_name" content="Dr.AnRaz">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Legal Research — Dr. Anikó Rasztovácz (Dr.AnRaz)">
+<meta name="twitter:title" content="Legal Intelligence — Dr. Anikó Rasztovácz (Dr.AnRaz)">
 <meta name="twitter:description" content="An AI-powered legal research tool that retrieves primary sources, verifies citations, and runs adversarial analysis across 22 jurisdictions.">
 <meta name="twitter:image" content="https://dr.anikorasztovacz.com/favicon.png">
 <link rel="alternate" hreflang="en" href="https://dr.anikorasztovacz.com/law.html">
@@ -94,7 +94,7 @@
         <li>Source verification &amp; citation treatment</li>
         <li>Adversarial analysis (3 AI roles)</li>
         <li>Deterministic safety gates</li>
-        <li>No query limits — use as much or as little as you need</li>
+        <li>No minimum or maximum — run as many queries as you need</li>
       </ul>
       <p style="margin-top:14px;font-size:14px;color:#555;">You add credit to your account and each query deducts from your balance. Unused credit does not expire.</p>
     </div>
@@ -134,10 +134,10 @@
     </div>
 
     <div class="gate" style="margin-top:24px;">
-      <p style="margin-bottom:18px;"><strong>Before launch</strong> — please read the <a href="legal-disclaimer.html">full legal disclaimer</a> so you understand what this tool is and what it is not.</p>
+      <p style="margin-bottom:18px;"><strong>Required before use</strong> — please read the <a href="legal-disclaimer.html">full legal disclaimer</a> so you understand what this tool is and what it is not. You must accept the disclaimer to sign up or place an order.</p>
       <label>
         <input type="checkbox" id="ack">
-        <span>I understand this is an educational research tool, not legal advice; that Dr. Anikó Rasztovácz is not an attorney and no attorney–client relationship is created; and that I must verify everything with a licensed lawyer before acting on it.</span>
+        <span>I have read the <a href="legal-disclaimer.html">legal disclaimer</a>. I understand this is an educational research tool, not legal advice; that Dr. Anikó Rasztovácz is not an attorney and no attorney–client relationship is created; and that I must verify everything with a licensed lawyer before acting on it.</span>
       </label>
     </div>
 
@@ -153,8 +153,20 @@
   var notifyEmail = document.getElementById("notify-email");
   var notifyMsg = document.getElementById("notify-msg");
 
+  function updateLaunchState() {
+    launch.style.opacity = ack.checked ? "1" : "0.5";
+    launch.style.pointerEvents = ack.checked ? "auto" : "none";
+  }
+  updateLaunchState();
+
   launch.addEventListener("click", function (e) {
     e.preventDefault();
+    if (!ack.checked) {
+      notifyMsg.style.display = "block";
+      notifyMsg.style.color = "#c62828";
+      notifyMsg.textContent = "Please accept the legal disclaimer first.";
+      return;
+    }
     var email = (notifyEmail.value || "").trim().toLowerCase();
     notifyMsg.style.display = "block";
     if (!email || !email.includes("@")) {
@@ -171,6 +183,7 @@
   });
 
   ack.addEventListener("change", function () {
+    updateLaunchState();
     try {
       if (ack.checked) {
         localStorage.setItem("lawai_disclaimer_ack", new Date().toISOString());
@@ -181,7 +194,7 @@
   });
 
   try {
-    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; }
+    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; updateLaunchState(); }
   } catch (e) {}
 
   // ── Student .edu discount verification ──

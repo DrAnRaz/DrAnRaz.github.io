@@ -94,7 +94,7 @@
         <li>Verifikacija izvora i provera citata</li>
         <li>Kontradiktorna analiza (3 AI uloge)</li>
         <li>Determinističke sigurnosne provere</li>
-        <li>Bez ograničenja upita — koristite koliko vam treba</li>
+        <li>Bez minimuma ili maksimuma — pokrenite koliko god upita vam treba</li>
       </ul>
       <p style="margin-top:14px;font-size:14px;color:#555;">Dopunite kredit na svom nalogu i svaki upit se oduzima od salda. Neiskorišćeni kredit ne ističe.</p>
     </div>
@@ -131,10 +131,10 @@
     </div>
 
     <div class="gate" style="margin-top:24px;">
-      <p style="margin-bottom:18px;"><strong>Pre pokretanja</strong> — pročitajte <a href="../legal-disclaimer.html">potpunu pravnu napomenu</a> kako biste razumeli šta ovaj alat jeste, a šta nije.</p>
+      <p style="margin-bottom:18px;"><strong>Obavezno pre korišćenja</strong> — pročitajte <a href="../legal-disclaimer.html">potpunu pravnu napomenu</a> kako biste razumeli šta ovaj alat jeste, a šta nije. Morate prihvatiti napomenu da biste se prijavili ili naručili.</p>
       <label>
         <input type="checkbox" id="ack">
-        <span>Razumem da je ovo edukativni istraživački alat, a ne pravni savet; da Dr. Anikó Rasztovácz nije advokat i da se ne uspostavlja nikakav odnos advokat–klijent; i da moram sve da proverim sa licenciranim advokatom pre nego što postupim po nalazima.</span>
+        <span>Pročitao/la sam <a href="../legal-disclaimer.html">pravnu napomenu</a>. Razumem da je ovo edukativni istraživački alat, a ne pravni savet; da Dr. Anikó Rasztovácz nije advokat i da se ne uspostavlja nikakav odnos advokat–klijent; i da moram sve da proverim sa licenciranim advokatom pre nego što postupim po nalazima.</span>
       </label>
     </div>
 
@@ -150,8 +150,20 @@
   var notifyEmail = document.getElementById("notify-email");
   var notifyMsg = document.getElementById("notify-msg");
 
+  function updateLaunchState() {
+    launch.style.opacity = ack.checked ? "1" : "0.5";
+    launch.style.pointerEvents = ack.checked ? "auto" : "none";
+  }
+  updateLaunchState();
+
   launch.addEventListener("click", function (e) {
     e.preventDefault();
+    if (!ack.checked) {
+      notifyMsg.style.display = "block";
+      notifyMsg.style.color = "#c62828";
+      notifyMsg.textContent = "Molimo vas, prvo prihvatite pravnu napomenu.";
+      return;
+    }
     var email = (notifyEmail.value || "").trim().toLowerCase();
     notifyMsg.style.display = "block";
     if (!email || !email.includes("@")) {
@@ -164,11 +176,11 @@
       "&body=" + encodeURIComponent("Molim vas obavestite me kada AnRaz Legal Intelligence bude pokrenut.\n\nEmail: " + email);
     window.location.href = mailto;
     notifyMsg.style.color = "#2e7d32";
-    notifyMsg.textContent = "Hvala! Pošaljite email koji se upravo otvorio da biste završili prijavu.";
-    try { localStorage.setItem("lawai_notify_email", email); } catch (e) {}
+    notifyMsg.textContent = "Vaša email aplikacija bi trebalo da se otvorila. Pošaljite poruku da završite prijavu.";
   });
 
   ack.addEventListener("change", function () {
+    updateLaunchState();
     try {
       if (ack.checked) {
         localStorage.setItem("lawai_disclaimer_ack", new Date().toISOString());
@@ -179,7 +191,7 @@
   });
 
   try {
-    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; }
+    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; updateLaunchState(); }
   } catch (e) {}
 
   // ── Student .edu discount verification ──

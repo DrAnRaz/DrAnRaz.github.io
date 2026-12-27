@@ -94,7 +94,7 @@
         <li>Forrásellenőrzés és hivatkozáskezelés</li>
         <li>Kontradiktórius elemzés (3 AI-szerep)</li>
         <li>Determinisztikus biztonsági kapuk</li>
-        <li>Nincs lekérdezési korlát — használd, amennyit szükséges</li>
+        <li>Nincs minimum vagy maximum — futtass annyi lekérdezést, amennyire szükséged van</li>
       </ul>
       <p style="margin-top:14px;font-size:14px;color:#555;">Feltöltesz egyenleget a fiókodra, és minden lekérdezés ebből vonódik le. A felhasználatlan egyenleg nem jár le.</p>
     </div>
@@ -131,10 +131,10 @@
     </div>
 
     <div class="gate" style="margin-top:24px;">
-      <p style="margin-bottom:18px;"><strong>Indulás előtt</strong> — kérlek, olvasd el a <a href="../legal-disclaimer.html">teljes jogi nyilatkozatot</a>, hogy megértsd, mi ez az eszköz és mi nem.</p>
+      <p style="margin-bottom:18px;"><strong>Használat előtt kötelező</strong> — kérlek, olvasd el a <a href="../legal-disclaimer.html">teljes jogi nyilatkozatot</a>, hogy megértsd, mi ez az eszköz és mi nem. A nyilatkozat elfogadása szükséges a feliratkozáshoz vagy megrendeléshez.</p>
       <label>
         <input type="checkbox" id="ack">
-        <span>Megértettem, hogy ez egy ismeretterjesztő kutatási eszköz, nem jogi tanácsadás; hogy Dr. Rasztovácz Anikó nem ügyvéd, és nem jön létre ügyvéd-ügyfél kapcsolat; valamint hogy mindent ellenőriznem kell engedéllyel rendelkező ügyvéddel, mielőtt bármilyen lépést tennék ez alapján.</span>
+        <span>Elolvastam a <a href="../legal-disclaimer.html">jogi nyilatkozatot</a>. Megértettem, hogy ez egy ismeretterjesztő kutatási eszköz, nem jogi tanácsadás; hogy Dr. Rasztovácz Anikó nem ügyvéd, és nem jön létre ügyvéd-ügyfél kapcsolat; valamint hogy mindent ellenőriznem kell engedéllyel rendelkező ügyvéddel, mielőtt bármilyen lépést tennék ez alapján.</span>
       </label>
     </div>
 
@@ -150,8 +150,20 @@
   var notifyEmail = document.getElementById("notify-email");
   var notifyMsg = document.getElementById("notify-msg");
 
+  function updateLaunchState() {
+    launch.style.opacity = ack.checked ? "1" : "0.5";
+    launch.style.pointerEvents = ack.checked ? "auto" : "none";
+  }
+  updateLaunchState();
+
   launch.addEventListener("click", function (e) {
     e.preventDefault();
+    if (!ack.checked) {
+      notifyMsg.style.display = "block";
+      notifyMsg.style.color = "#c62828";
+      notifyMsg.textContent = "Kérlek, először fogadd el a jogi nyilatkozatot.";
+      return;
+    }
     var email = (notifyEmail.value || "").trim().toLowerCase();
     notifyMsg.style.display = "block";
     if (!email || !email.includes("@")) {
@@ -164,11 +176,11 @@
       "&body=" + encodeURIComponent("Kérem, értesítsenek, amikor az AnRaz Legal Intelligence elindul.\n\nE-mail: " + email);
     window.location.href = mailto;
     notifyMsg.style.color = "#2e7d32";
-    notifyMsg.textContent = "Köszönjük! Küld el a most megnyílt e-mailt a feliratkozás befejezéséhez.";
-    try { localStorage.setItem("lawai_notify_email", email); } catch (e) {}
+    notifyMsg.textContent = "Az e-mail alkalmazásod megnyílt. Küld el az üzenetet a feliratkozás befejezéséhez.";
   });
 
   ack.addEventListener("change", function () {
+    updateLaunchState();
     try {
       if (ack.checked) {
         localStorage.setItem("lawai_disclaimer_ack", new Date().toISOString());
@@ -179,7 +191,7 @@
   });
 
   try {
-    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; }
+    if (localStorage.getItem("lawai_disclaimer_ack")) { ack.checked = true; updateLaunchState(); }
   } catch (e) {}
 
   // ── Diák .edu kedvezmény ellenőrzés ──
