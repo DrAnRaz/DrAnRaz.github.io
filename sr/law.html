@@ -64,7 +64,7 @@
   <div class="wrap" style="max-width:820px;">
     <div class="kicker">AnRaz Legal Intelligence</div>
     <h1 style="font-size:38px;">AnRaz Legal Intelligence</h1>
-    <p style="margin-top:20px;font-size:19px;line-height:1.6;">Istraživački instrument koji sprovodi strukturiranu pravnu analizu preko više AI modela, zasnovan na zvaničnim državnim izvorima — i koji zadržava svaki nalaz koji ne može da poveže sa konkretnim izvorom. Strože provere utvrđuju koji je dokument zaista preuzet, odakle potiče svaki citat i da li zaključak protivreči preuzetom tekstu.</p>
+    <p style="margin-top:20px;font-size:19px;line-height:1.6;">Istraživački instrument koji sprovodi strukturiranu pravnu analizu preko više AI modela, zasnovan na zvaničnim državnim izvorima — i osmišljen da zadrži svaki nalaz koji ne može da poveže sa konkretnim izvorom. Strože provere utvrđuju koji je dokument zaista preuzet, odakle potiče svaki citat i da li zaključak protivreči preuzetom tekstu.</p>
 
     <p style="margin-top:16px;"><strong>Ovo nije pravni savet i ja nisam advokat.</strong> Ovo je način da se orijentišete u nepoznatoj oblasti prava pre nego što razgovarate sa kvalifikovanim stručnjakom.</p>
 
@@ -75,7 +75,7 @@
       <li><strong>Proverava identitet onoga što je preuzeto</strong> — koji sud, koji zakon, koju verziju — i tretira rezultate pretrage kao tragove dok autoritativni dokument nije u rukama.</li>
       <li><strong>Proverava da li je svaka odredba još uvek na snazi</strong>, označavajući sve što je ukinuto, izmenjeno ili još nije stupilo na snagu.</li>
       <li><strong>Sprovodi kontradiktornu analizu.</strong> U režimu <em>Debata</em>, tri uloge raspravljaju o pitanju — zastupnik tužioca, zastupnik tuženog i nezavisni analitičar. U režimu <em>Konsultacija</em>, savetnik, đavolji advokat i sudska perspektiva.</li>
-      <li><strong>Proverava svaki citat</strong> u odnosu na preuzeti tekst, vodi evidenciju o poreklu svakog citata i blokira svaki navod koji ne može da verifikuje.</li>
+      <li><strong>Proverava svaki citat</strong> u odnosu na preuzeti tekst, vodi evidenciju o poreklu svakog citata i osmišljen je da blokira navode koje ne može da verifikuje.</li>
       <li><strong>Zadržava zaključak koji protivreči sopstvenim dokazima</strong> — potvrđeni sukob sa preuzetim tekstom zaustavlja objavljivanje, čak i kada sve ostalo izgleda ispravno.</li>
       <li><strong>Označava sopstveni nivo pouzdanosti</strong> za svaku tačku — ustaljeno, sporno, neizvesno ili nepoznato.</li>
     </ul>
@@ -153,8 +153,7 @@
   var notifyMsg = document.getElementById("notify-msg");
 
   function updateLaunchState() {
-    launch.style.opacity = ack.checked ? "1" : "0.5";
-    launch.style.pointerEvents = ack.checked ? "auto" : "none";
+    /* opacity/pointerEvents removed: button always clickable, disclaimer check shows warning */
   }
   updateLaunchState();
 
@@ -222,7 +221,7 @@
       if (isEdu) {
         eduMsg.style.color = "#2e7d32";
         eduMsg.textContent = "Akademski email je prepoznat. Kada zatražite pristup, napomenite studentski popust — plaćate $0,50 po upitu (50% popusta).";
-        try { localStorage.setItem("lawai_edu_email", email); } catch (e) {}
+        /* email not stored locally */
       } else {
         eduMsg.style.color = "#c62828";
         eduMsg.textContent = "Ovo ne izgleda kao akademski email (.edu, .ac.uk, .edu.au itd.). Ako mislite da je ovo greška, napomenite to u zahtevu za pristup.";

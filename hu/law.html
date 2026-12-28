@@ -64,7 +64,7 @@
   <div class="wrap" style="max-width:820px;">
     <div class="kicker">AnRaz Legal Intelligence</div>
     <h1 style="font-size:38px;">AnRaz Legal Intelligence</h1>
-    <p style="margin-top:20px;font-size:19px;line-height:1.6;">Egy kutatási eszköz, amely strukturált jogi elemzést futtat több AI-modellen keresztül, hivatalos kormányzati forrásokra támaszkodva — és visszatart mindent, amit nem tud konkrét forrásra visszavezetni. Szigorúbb ellenőrzések vizsgálják, mely dokumentumot kapta meg valóban, honnan származik az idézet, és hogy a következtetés nem mond-e ellent a visszakeresett szövegnek.</p>
+    <p style="margin-top:20px;font-size:19px;line-height:1.6;">Egy kutatási eszköz, amely strukturált jogi elemzést futtat több AI-modellen keresztül, hivatalos kormányzati forrásokra támaszkodva — és úgy készült, hogy visszatartson mindent, amit nem tud konkrét forrásra visszavezetni. Szigorúbb ellenőrzések vizsgálják, mely dokumentumot kapta meg valóban, honnan származik az idézet, és hogy a következtetés nem mond-e ellent a visszakeresett szövegnek.</p>
 
     <p style="margin-top:16px;"><strong>Ez nem jogi tanácsadás, és nem vagyok ügyvéd.</strong> Ez egy módja annak, hogy tájékozódj egy ismeretlen jogterületen, mielőtt hozzáértő szakemberrel beszélnél.</p>
 
@@ -75,7 +75,7 @@
       <li><strong>Ellenőrzi a visszakeresett dokumentum azonosságát</strong> — melyik bíróság, melyik jogszabály, melyik verzió — és a keresési eredményeket addig nyomként kezeli, amíg a hiteles dokumentum nincs a kezében.</li>
       <li><strong>Ellenőrzi, hogy az adott rendelkezés még hatályban van-e</strong>, jelezve minden hatályon kívül helyezett, módosított vagy még nem hatályos elemet.</li>
       <li><strong>Kontradiktórius elemzést futtat.</strong> <em>Vita</em> módban három szerep érvel az ügyről — a felperes jogi képviselője, az alperes jogi képviselője és egy független elemző. <em>Konzultáció</em> módban egy tanácsadó, egy ördög ügyvédje és egy bírói nézőpont.</li>
-      <li><strong>Minden hivatkozást ellenőriz</strong> a visszakeresett szöveg alapján, nyilvántartja, honnan származik az egyes idézetek, és blokkol minden olyan állítást, amelyet nem tud igazolni.</li>
+      <li><strong>Minden hivatkozást ellenőriz</strong> a visszakeresett szöveg alapján, nyilvántartja, honnan származik az egyes idézetek, és úgy készült, hogy blokkolja azokat az állításokat, amelyeket nem tud igazolni.</li>
       <li><strong>Visszatartja a saját bizonyítékának ellentmondó következtetést</strong> — ha a visszakeresett szöveggel igazolt ellentmondást talál, az megállítja a publikálást, még akkor is, ha a többi rész rendben van.</li>
       <li><strong>Saját magabiztossági szintjét jelöli</strong> minden pontnál — egyértelmű, vitatott, bizonytalan, vagy ismeretlen.</li>
     </ul>
@@ -153,8 +153,7 @@
   var notifyMsg = document.getElementById("notify-msg");
 
   function updateLaunchState() {
-    launch.style.opacity = ack.checked ? "1" : "0.5";
-    launch.style.pointerEvents = ack.checked ? "auto" : "none";
+    /* opacity/pointerEvents removed: button always clickable, disclaimer check shows warning */
   }
   updateLaunchState();
 
@@ -222,7 +221,7 @@
       if (isEdu) {
         eduMsg.style.color = "#2e7d32";
         eduMsg.textContent = "Akadémiai e-mail felismerve. A hozzáférés kérésekor említsd meg a diákkedvezményt — lekérdezésenként $0,50-t fizetsz (50% kedvezmény).";
-        try { localStorage.setItem("lawai_edu_email", email); } catch (e) {}
+        /* email not stored locally */
       } else {
         eduMsg.style.color = "#c62828";
         eduMsg.textContent = "Ez nem tűnik akadémiai e-mail címnek (.edu, .ac.uk, .edu.au stb.). Ha úgy gondolod, hogy ez tévedés, említsd meg a hozzáférési kérelemben.";
