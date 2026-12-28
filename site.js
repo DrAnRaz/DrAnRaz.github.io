@@ -45,7 +45,7 @@ var PREFIX = LANG === 'en' ? '' : '/' + LANG;
 
   var i18n = {
     en: {
-      tagline: 'Organizational psychologist (Ph.D.) with a leadership-coaching background. Research-grounded tools for growth \u2014 for everyone.',
+      tagline: 'Ph.D. in Industrial-Organizational Psychology, with a leadership-coaching background. Research-grounded tools for growth \u2014 for everyone.',
       dbt: 'The DBT-inspired content on this site is educational and self-help in nature. It is not therapy, diagnosis, or treatment, and it does not replace care from a licensed mental-health professional. If you are in immediate danger or might harm yourself, call your local emergency number. If you are in crisis: in the US, call or text <strong>988</strong>, or text HOME to <strong>741741</strong>. In Hungary, call <strong>116 123</strong> (free, 24/7). In Serbia, call <strong>0800 300 303</strong> (daily, 14:00\u201323:00 local time). In other countries, look for a verified local crisis line.',
       legal: 'AnRaz Legal Intelligence provides general legal information for education and research only. It is not legal advice, it does not create an attorney\u2013client relationship, and it is not a substitute for a licensed attorney in your jurisdiction.',
       ai: 'This website was built with the help of AI tools. Every page was reviewed and approved by Dr. Anik\u00f3 Rasztov\u00e1cz, and the views expressed are her own.',
