@@ -6,6 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self';">
 <title>AnRaz Jogi Kutatás — Dr. Rasztovácz Anikó (Dr.AnRaz)</title>
+<meta name="description" content="Mesterséges intelligenciával működő jogi kutatási eszköz, amely elsődleges forrásokat keres ki, ellenőrzi a hivatkozásokat, és kontradiktórius elemzést futtat 22 joghatóságban.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="stylesheet" href="../styles.css">
@@ -68,7 +69,7 @@
     <h2 style="margin-top:44px;font-size:24px;">Hogyan működik</h2>
     <p style="margin-top:14px;">Válassz joghatóságot, jogterületet, és írd le a kérdésedet. A rendszer ezután:</p>
     <ul class="limits" style="margin-top:14px;padding-left:22px;">
-      <li><strong>Visszakeresi a tényleges forrászszöveget</strong> hivatalos jogszabályi és bírósági adatbázisokból — nem csupán a forrásmegnevezések listáját, hanem magukat a rendelkezéseket és ítéleteket.</li>
+      <li><strong>Visszakeresi a tényleges forrásszöveget</strong> hivatalos jogszabályi és bírósági adatbázisokból — nem csupán a forrásmegnevezések listáját, hanem magukat a rendelkezéseket és ítéleteket.</li>
       <li><strong>Ellenőrzi a visszakeresett dokumentum azonosságát</strong> — melyik bíróság, melyik jogszabály, melyik verzió — és a keresési eredményeket addig nyomként kezeli, amíg a hiteles dokumentum nincs a kezében.</li>
       <li><strong>Ellenőrzi, hogy az adott rendelkezés még hatályban van-e</strong>, jelezve minden hatályon kívül helyezett, módosított vagy még nem hatályos elemet.</li>
       <li><strong>Kontradiktórius elemzést futtat.</strong> <em>Vita</em> módban három szerep érvel az ügyről — a felperes jogi képviselője, az alperes jogi képviselője és egy független elemző. <em>Konzultáció</em> módban egy tanácsadó, egy ördög ügyvédje és egy bírói nézőpont.</li>
@@ -126,14 +127,15 @@
         <input type="email" id="notify-email" placeholder="email@cimed.hu" aria-label="E-mail címed" style="padding:10px 14px;border:1px solid #ccc;border-radius:4px;font-size:15px;min-width:240px;">
         <a class="btn" id="launch" href="#" style="display:inline-block;">Értesítést kérek</a>
       </div>
+      <p style="margin:10px 0 0;font-size:13px;color:#777;">Ez megnyitja az e-mail alkalmazásodat egy előre kitöltött üzenettel. Te magad küldöd el — semmi nem kerül tárolásra vagy automatikus továbbításra. Ha az e-mail alkalmazásod nem nyílik meg, írj a <strong>Dr.AnRaz@yandex.com</strong> címre „Notify me at launch" tárggyal.</p>
       <p id="notify-msg" role="status" aria-live="polite" style="margin:10px 0 0;font-size:14px;color:#555;display:none;"></p>
     </div>
 
     <div class="gate" style="margin-top:24px;">
-      <p style="margin-bottom:18px;"><strong>Használat előtt kötelező</strong> — kérlek, olvasd el a <a href="../legal-disclaimer.html">teljes jogi nyilatkozatot</a>, hogy megértsd, mi ez az eszköz és mi nem. A nyilatkozat elfogadása szükséges a feliratkozáshoz vagy megrendeléshez.</p>
+      <p style="margin-bottom:18px;"><strong>Használat előtt kötelező</strong> — kérlek, olvasd el a <a href="../legal-disclaimer.html">teljes jogi nyilatkozatot</a> (angol nyelven), hogy megértsd, mi ez az eszköz és mi nem. A nyilatkozat elfogadása szükséges a feliratkozáshoz vagy megrendeléshez.</p>
       <label>
         <input type="checkbox" id="ack">
-        <span>Elolvastam a <a href="../legal-disclaimer.html">jogi nyilatkozatot</a>. Megértettem, hogy ez egy ismeretterjesztő kutatási eszköz, nem jogi tanácsadás; hogy Dr. Rasztovácz Anikó nem ügyvéd, és nem jön létre ügyvéd-ügyfél kapcsolat; valamint hogy mindent ellenőriznem kell engedéllyel rendelkező ügyvéddel, mielőtt bármilyen lépést tennék ez alapján.</span>
+        <span>Elolvastam a <a href="../legal-disclaimer.html">jogi nyilatkozatot</a> (angol nyelven). Megértettem, hogy ez egy ismeretterjesztő kutatási eszköz, nem jogi tanácsadás; hogy Dr. Rasztovácz Anikó nem ügyvéd, és nem jön létre ügyvéd-ügyfél kapcsolat; valamint hogy mindent ellenőriznem kell engedéllyel rendelkező ügyvéddel, mielőtt bármilyen lépést tennék ez alapján.</span>
       </label>
     </div>
 
@@ -174,7 +176,7 @@
       "&body=" + encodeURIComponent("Kérem, értesítsenek, amikor az AnRaz Legal Intelligence elindul.\n\nE-mail: " + email);
     window.location.href = mailto;
     notifyMsg.style.color = "#2e7d32";
-    notifyMsg.textContent = "Az e-mail alkalmazásod megnyílt. Küld el az üzenetet a feliratkozás befejezéséhez.";
+    notifyMsg.textContent = "Az e-mail alkalmazásod megnyílt. Küldd el az üzenetet a feliratkozás befejezéséhez.";
   });
 
   ack.addEventListener("change", function () {

@@ -28,7 +28,7 @@
   --navy: #1a2e4f;
   --ivory: #f4f0e6;
   --sage: #7a9e7e;
-  --gold: #8a6830;
+  --gold: #845f1a;
   --sand: #e3dcc9;
   --ink: #22314d;
 }
@@ -49,6 +49,11 @@ h2 { font-size: 30px; line-height: 1.25; font-weight: 600; margin-bottom: 18px; 
 h3 { font-size: 20px; font-weight: 600; margin-bottom: 8px; }
 
 a { color: var(--gold); }
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
 
 .wrap { max-width: 1060px; margin: 0 auto; padding: 0 24px; }
 
