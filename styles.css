@@ -1,6 +1,29 @@
 /* Dr.AnRaz — website (Direction C: locked palette + new content hierarchy)
    Palette: navy #1a2e4f · ivory #f4f0e6 · sage #7a9e7e · gold #a07a3c */
 
+/* Self-hosted fonts (GDPR: no external requests to Google) */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('fonts/inter-variable.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('fonts/lora-normal.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/lora-italic.woff') format('woff');
+}
+
 :root {
   --navy: #1a2e4f;
   --ivory: #f4f0e6;
